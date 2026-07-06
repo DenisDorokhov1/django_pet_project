@@ -1,0 +1,128 @@
+[
+    {
+        "model": "shopapp.product",
+        "pk": 1,
+        "fields": {
+            "name": "Apples",
+            "description": "",
+            "price": "55.00",
+            "count": 10,
+            "discount": 10,
+            "created_at": "2026-05-15T08:17:21.807Z",
+            "archived": false,
+            "preview": "products/product_1/preview/c6ehvdjRUF0_UnX1l2M.jpg"
+        }
+    },
+    {
+        "model": "shopapp.product",
+        "pk": 2,
+        "fields": {
+            "name": "Bananas",
+            "description": "They are delivered from Brazil. Not apples",
+            "price": "2599.00",
+            "count": 10,
+            "discount": 10,
+            "created_at": "2026-05-15T08:17:21.807Z",
+            "archived": true,
+            "preview": ""
+        }
+    },
+    {
+        "model": "shopapp.product",
+        "pk": 3,
+        "fields": {
+            "name": "Kiwis",
+            "description": "yellow and green",
+            "price": "3199.00",
+            "count": 10,
+            "discount": 15,
+            "created_at": "2026-05-15T08:17:21.807Z",
+            "archived": true,
+            "preview": ""
+        }
+    },
+    {
+        "model": "shopapp.product",
+        "pk": 5,
+        "fields": {
+            "name": "Mango",
+            "description": "great mango",
+            "price": "999.22",
+            "count": 10,
+            "discount": 0,
+            "created_at": "2026-05-21T16:02:48.653Z",
+            "archived": true,
+            "preview": ""
+        }
+    },
+    {
+        "model": "shopapp.product",
+        "pk": 6,
+        "fields": {
+            "name": "Watermelon",
+            "description": "green and big",
+            "price": "150.00",
+            "count": 10,
+            "discount": 10,
+            "created_at": "2026-05-21T16:47:48.628Z",
+            "archived": false,
+            "preview": ""
+        }
+    },
+    {
+        "model": "shopapp.product",
+        "pk": 7,
+        "fields": {
+            "name": "Peach",
+            "description": "fresh and tasty",
+            "price": "100.00",
+            "count": 10,
+            "discount": 10,
+            "created_at": "2026-05-28T08:48:08.321Z",
+            "archived": false,
+            "preview": "products/product_7/preview/zG9oPWN5sUs.jpg"
+        }
+    },
+    {
+        "model": "shopapp.product",
+        "pk": 8,
+        "fields": {
+            "name": "Melon",
+            "description": "yellow and big",
+            "price": "150.00",
+            "count": 10,
+            "discount": 10,
+            "created_at": "2026-06-01T14:30:11.026Z",
+            "archived": true,
+            "preview": ""
+        }
+    },
+    {
+        "model": "shopapp.product",
+        "pk": 9,
+        "fields": {
+            "name": "Peas",
+            "description": "small and green",
+            "price": "101.00",
+            "count": 10,
+            "discount": 0,
+            "created_at": "2026-06-01T14:32:54.586Z",
+            "archived": false,
+            "preview": ""
+        }
+    },
+    {
+        "model": "shopapp.product",
+        "pk": 10,
+        "fields": {
+            "name": "Lemon",
+            "description": "yellow, but very small",
+            "price": "120.00",
+            "count": 10,
+            "discount": 13,
+            "created_at": "2026-06-15T11:45:28.092Z",
+            "archived": false,
+            "preview": "products/product_None/preview/360_F_822166213_eR9H8MFdjYC4JXXuscGkT4FsqW2FEtwn_A1P76Xl.jpg"
+        }
+    }
+]

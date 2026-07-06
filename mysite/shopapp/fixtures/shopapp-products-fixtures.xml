@@ -1,0 +1,93 @@
+<?xml version="1.0" encoding="utf-8"?>
+<django-objects version="1.0">
+    <object model="shopapp.product" pk="1">
+        <field name="name" type="CharField">Apples</field>
+        <field name="description" type="TextField"></field>
+        <field name="price" type="DecimalField">55.00</field>
+        <field name="count" type="PositiveSmallIntegerField">10</field>
+        <field name="discount" type="SmallIntegerField">10</field>
+        <field name="created_at" type="DateTimeField">2026-05-15T08:17:21.807000+00:00</field>
+        <field name="archived" type="BooleanField">False</field>
+        <field name="preview" type="FileField">products/product_1/preview/c6ehvdjRUF0_UnX1l2M.jpg</field>
+    </object>
+    <object model="shopapp.product" pk="2">
+        <field name="name" type="CharField">Bananas</field>
+        <field name="description" type="TextField">They are delivered from Brazil. Not apples</field>
+        <field name="price" type="DecimalField">2599.00</field>
+        <field name="count" type="PositiveSmallIntegerField">10</field>
+        <field name="discount" type="SmallIntegerField">10</field>
+        <field name="created_at" type="DateTimeField">2026-05-15T08:17:21.807000+00:00</field>
+        <field name="archived" type="BooleanField">True</field>
+        <field name="preview" type="FileField"></field>
+    </object>
+    <object model="shopapp.product" pk="3">
+        <field name="name" type="CharField">Kiwis</field>
+        <field name="description" type="TextField">yellow and green</field>
+        <field name="price" type="DecimalField">3199.00</field>
+        <field name="count" type="PositiveSmallIntegerField">10</field>
+        <field name="discount" type="SmallIntegerField">15</field>
+        <field name="created_at" type="DateTimeField">2026-05-15T08:17:21.807000+00:00</field>
+        <field name="archived" type="BooleanField">True</field>
+        <field name="preview" type="FileField"></field>
+    </object>
+    <object model="shopapp.product" pk="5">
+        <field name="name" type="CharField">Mango</field>
+        <field name="description" type="TextField">great mango</field>
+        <field name="price" type="DecimalField">999.22</field>
+        <field name="count" type="PositiveSmallIntegerField">10</field>
+        <field name="discount" type="SmallIntegerField">0</field>
+        <field name="created_at" type="DateTimeField">2026-05-21T16:02:48.653000+00:00</field>
+        <field name="archived" type="BooleanField">True</field>
+        <field name="preview" type="FileField"></field>
+    </object>
+    <object model="shopapp.product" pk="6">
+        <field name="name" type="CharField">Watermelon</field>
+        <field name="description" type="TextField">green and big</field>
+        <field name="price" type="DecimalField">150.00</field>
+        <field name="count" type="PositiveSmallIntegerField">10</field>
+        <field name="discount" type="SmallIntegerField">10</field>
+        <field name="created_at" type="DateTimeField">2026-05-21T16:47:48.628000+00:00</field>
+        <field name="archived" type="BooleanField">False</field>
+        <field name="preview" type="FileField"></field>
+    </object>
+    <object model="shopapp.product" pk="7">
+        <field name="name" type="CharField">Peach</field>
+        <field name="description" type="TextField">fresh and tasty</field>
+        <field name="price" type="DecimalField">100.00</field>
+        <field name="count" type="PositiveSmallIntegerField">10</field>
+        <field name="discount" type="SmallIntegerField">10</field>
+        <field name="created_at" type="DateTimeField">2026-05-28T08:48:08.321000+00:00</field>
+        <field name="archived" type="BooleanField">False</field>
+        <field name="preview" type="FileField">products/product_7/preview/zG9oPWN5sUs.jpg</field>
+    </object>
+    <object model="shopapp.product" pk="8">
+        <field name="name" type="CharField">Melon</field>
+        <field name="description" type="TextField">yellow and big</field>
+        <field name="price" type="DecimalField">150.00</field>
+        <field name="count" type="PositiveSmallIntegerField">10</field>
+        <field name="discount" type="SmallIntegerField">10</field>
+        <field name="created_at" type="DateTimeField">2026-06-01T14:30:11.026000+00:00</field>
+        <field name="archived" type="BooleanField">True</field>
+        <field name="preview" type="FileField"></field>
+    </object>
+    <object model="shopapp.product" pk="9">
+        <field name="name" type="CharField">Peas</field>
+        <field name="description" type="TextField">small and green</field>
+        <field name="price" type="DecimalField">101.00</field>
+        <field name="count" type="PositiveSmallIntegerField">10</field>
+        <field name="discount" type="SmallIntegerField">0</field>
+        <field name="created_at" type="DateTimeField">2026-06-01T14:32:54.586000+00:00</field>
+        <field name="archived" type="BooleanField">False</field>
+        <field name="preview" type="FileField"></field>
+    </object>
+    <object model="shopapp.product" pk="10">
+        <field name="name" type="CharField">Lemon</field>
+        <field name="description" type="TextField">yellow, but very small</field>
+        <field name="price" type="DecimalField">120.00</field>
+        <field name="count" type="PositiveSmallIntegerField">10</field>
+        <field name="discount" type="SmallIntegerField">13</field>
+        <field name="created_at" type="DateTimeField">2026-06-15T11:45:28.092046+00:00</field>
+        <field name="archived" type="BooleanField">False</field>
+        <field name="preview" type="FileField">products/product_None/preview/360_F_822166213_eR9H8MFdjYC4JXXuscGkT4FsqW2FEtwn_A1P76Xl.jpg</field>
+    </object>
+</django-objects>

@@ -1,0 +1,83 @@
+[
+    {
+        "model": "auth.user",
+        "pk": 1,
+        "fields": {
+            "password": "pbkdf2_sha256$320000$UsjLiGJ7H1ZA4AVlBYHw9U$QICybjOOTpwXhW6xpltjgU+3NmNRGr6T3l5VpFMtHLw=",
+            "last_login": "2026-06-01T14:39:11.982Z",
+            "is_superuser": true,
+            "username": "denis",
+            "first_name": "Denis",
+            "last_name": "",
+            "email": "",
+            "is_staff": true,
+            "is_active": true,
+            "date_joined": "2026-05-14T08:13:03Z",
+            "groups": [],
+            "user_permissions": []
+        }
+    },
+    {
+        "model": "auth.user",
+        "pk": 2,
+        "fields": {
+            "password": "pbkdf2_sha256$320000$JjoGJdYE4ekqzBBHWknrMF$aMxbpaWilEUQAwLlh9MukXHOGwuMY7LWXrbeM4hAYag=",
+            "last_login": "2026-06-01T14:50:41.426Z",
+            "is_superuser": false,
+            "username": "sam",
+            "first_name": "",
+            "last_name": "",
+            "email": "",
+            "is_staff": true,
+            "is_active": true,
+            "date_joined": "2026-06-01T08:19:13Z",
+            "groups": [],
+            "user_permissions": [
+                26
+            ]
+        }
+    },
+    {
+        "model": "auth.user",
+        "pk": 3,
+        "fields": {
+            "password": "pbkdf2_sha256$320000$tAis8PsSB4zAvWTG6TBQ4V$2y+lNAjJUqKjEtQ+hVYvBI/7JjRwmIHa8KgQHDtd2fQ=",
+            "last_login": "2026-06-01T14:49:17.864Z",
+            "is_superuser": false,
+            "username": "john",
+            "first_name": "",
+            "last_name": "",
+            "email": "",
+            "is_staff": false,
+            "is_active": true,
+            "date_joined": "2026-06-01T08:26:24Z",
+            "groups": [],
+            "user_permissions": [
+                32,
+                25
+            ]
+        }
+    },
+    {
+        "model": "auth.user",
+        "pk": 4,
+        "fields": {
+            "password": "pbkdf2_sha256$320000$LSGA4bRiyqk5hmnF8OnTvM$rIy+Skc4HbZSOs8R30mCSyU2PDf9u0Vq6dMuKeYnivw=",
+            "last_login": "2026-06-01T14:51:19.519Z",
+            "is_superuser": false,
+            "username": "tomas",
+            "first_name": "",
+            "last_name": "",
+            "email": "",
+            "is_staff": false,
+            "is_active": true,
+            "date_joined": "2026-06-01T08:49:54.043Z",
+            "groups": [
+                4
+            ],
+            "user_permissions": [
+                4
+            ]
+        }
+    }
+]

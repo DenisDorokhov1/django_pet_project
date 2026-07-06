@@ -1,0 +1,47 @@
+{% extends "myauth/base.html" %}
+{% load static %}
+
+{% block title %}
+    User {{profile.pk}}
+{% endblock title %}
+
+{% block extra_css %}
+    <link rel="stylesheet" type="text/css" href="{% static 'myauth/css/styles.css' %}">
+{% endblock extra_css %}
+
+{% block body %}
+    <div class="profile-container">
+        
+        <div class="profile-avatar-side">
+            {% if profile.avatar %}
+                <img src="{{ profile.avatar.url }}" 
+                     alt="{{ profile.user.username }}" 
+                     class="avatar-image">
+            {% else %}
+                <div class="no-avatar-box">No avatar</div>
+            {% endif %}
+        </div>
+
+        <div class="profile-info-side">
+            <h1>User <strong>{{ profile.user.username }}</strong></h1>
+            
+            <div class="bio-section">
+                <h3>Bio:</h3> 
+                <em>{{ profile.bio|default:"No bio provided yet." }}</em>
+            </div>
+
+            <div class="buttons-section">
+                <a href="{% url 'myauth:users-list' %}" class="btn-secondary">
+                    Back to users' list
+                </a>
+                
+                {% if user == profile.user or user.is_staff %}
+                    <a href="{% url 'myauth:update-about-me' pk=profile.pk %}" class="btn-primary">
+                        Change avatar
+                    </a>
+                {% endif %}
+            </div>
+        </div>
+
+    </div>
+{% endblock body %}

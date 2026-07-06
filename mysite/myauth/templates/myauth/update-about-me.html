@@ -1,0 +1,31 @@
+{% extends "myauth/base.html" %}
+{% load static %}
+
+{% block title %}
+    Update my info
+{% endblock title %}
+
+{% block extra_css %}
+    <link rel="stylesheet" type="text/css" href="{% static 'myauth/css/styles.css' %}">
+{% endblock extra_css %}
+
+{% block body %}
+    <div class="form-container">
+        <h2>Update Profile</h2>
+        
+        <form method="post" enctype="multipart/form-data" class="profile-form">
+            {% csrf_token %}
+            
+            <div class="form-fields">
+                {{ form.as_p }}
+            </div>
+            
+            <div class="form-buttons">
+                <button type="submit" class="btn-primary">Change</button>
+                <a href="{% url 'myauth:about-me' %}" class="btn-secondary">
+                    Back to my profile
+                </a>
+            </div>
+        </form>
+    </div>
+{% endblock body %}
